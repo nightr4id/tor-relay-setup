@@ -53,7 +53,7 @@ The installer contains package-manager support for these Linux distribution fami
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tor-relay-setup.git
+git clone https://github.com/nightr4id/tor-relay-setup.git
 cd tor-relay-setup
 ```
 
